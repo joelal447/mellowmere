@@ -8,7 +8,7 @@ The whole game is a single HTML file. No install, no accounts, no ads, no tracki
 
 ## Play
 
-**Online:** `https://YOUR-USERNAME.github.io/YOUR-REPO/` (once GitHub Pages is switched on, see below)
+**Online:** `https://joelal447.github.io/mellowmere/` (once GitHub Pages is switched on, see below)
 
 **Offline:** download `index.html` and open it in any modern browser.
 
@@ -56,7 +56,7 @@ Every question has a hint, a short explanation after answering, and a read-aloud
 1. Make sure the game file is named `index.html` in the root of the repository.
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, pick `main` and `/ (root)`, then **Save**.
-4. After a minute or two the game is live at `https://YOUR-USERNAME.github.io/YOUR-REPO/`.
+4. After a minute or two the game is live at `https://joelal447.github.io/mellowmere/`.
 
 ## Privacy and saving
 
