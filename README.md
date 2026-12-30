@@ -2,7 +2,7 @@
 
 A gentle first-person learning adventure for young children (roughly ages 5–8). Explore three magical realms, meet friendly creatures, solve hands-on maths, reading, spelling and science puzzles, and fill your Wonderdex with cards.
 
-**Version 3.0**
+**Version 4.0**
 
 The whole game is a single HTML file. No install, no accounts, no ads, no tracking, and it works offline.
 
@@ -19,6 +19,10 @@ The whole game is a single HTML file. No install, no accounts, no ads, no tracki
 - **Three realms to explore** in first-person 3D: Moonberry Meadow, Crystal Coast and the Starlit Library, each with its own maze, scenery, sky and music.
 - **Eight card keepers per realm.** Each one offers a short quest of three to five puzzles. Finish it to earn their card.
 - **The Rainbow Gate.** Collect all eight cards and a gate appears. A mixed quiz from all four subjects opens the way to the next realm. After the third realm, Endless Star Mode keeps going with fresh card sets.
+- **Restore each realm.** Realms start faded. Every card and every mended wonder brings back colour, flowers and a flowing fountain.
+- **Things to mend.** Three hands-on puzzles in each realm: fit planks to a bridge, balance scales, plant equal rows, and turn mirrors to steer light. Nothing is marked wrong; pieces can always be taken back.
+- **My Garden.** Spend stars on ponds, paths, native trees and more. Pets and creatures the player has met wander through it. Ten garden ideas practise area, rows, patterns, doubling and symmetry. Taking something back returns all its stars.
+- **A living sky.** Day, sunset, starry night, rain and puddles pass as you explore. Seasons follow the Southern Hemisphere calendar, the moon shows its real phase, and Matariki appears in June and July. Tap the sky button for thirteen sky cards.
 - **Wonder spots.** Thirty glowing "?" bubbles hide short facts about nature, the sea and space, most with a kupu Māori (Māori word). They collect in a Wonder Journal.
 - **Creatures to meet.** Nine animated creatures of Aotearoa wander the realms, three in each. Walk up to one to earn its Kupu Card, with its Māori name, a guide to saying it and a fact. Words already met come back in matching puzzles.
 - **Daily star wishes.** Three small goals each day.
@@ -29,6 +33,8 @@ The whole game is a single HTML file. No install, no accounts, no ads, no tracki
 |---|---|
 | ![Reading a clock](screenshots/puzzle-clock.png) | ![Sorting puzzle](screenshots/puzzle-sort.png) |
 | ![A wonder spot fact](screenshots/wonder-spot.png) | ![The Starlit Library](screenshots/library.png) |
+| ![A faded realm waiting to be restored](screenshots/faded.png) | ![Night in the restored meadow](screenshots/night.png) |
+| ![Steering light with mirrors](screenshots/mirrors.png) | ![My Garden](screenshots/garden.png) |
 | ![Meeting a kiwi](screenshots/creature.png) | ![The welcome screen](screenshots/welcome.png) |
 
 ## What children practise
