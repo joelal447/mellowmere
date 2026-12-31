@@ -2,7 +2,7 @@
 
 A gentle first-person learning adventure for young children (roughly ages 5–8). Explore three magical realms, meet friendly creatures, solve hands-on maths, reading, spelling and science puzzles, and fill your Wonderdex with cards.
 
-**Version 4.0**
+**Version 5.0**
 
 The whole game is a single HTML file. No install, no accounts, no ads, no tracking, and it works offline.
 
@@ -22,6 +22,9 @@ The whole game is a single HTML file. No install, no accounts, no ads, no tracki
 - **Restore each realm.** Realms start faded. Every card and every mended wonder brings back colour, flowers and a flowing fountain.
 - **Things to mend.** Three hands-on puzzles in each realm: fit planks to a bridge, balance scales, plant equal rows, and turn mirrors to steer light. Nothing is marked wrong; pieces can always be taken back.
 - **My Garden.** Spend stars on ponds, paths, native trees and more. Pets and creatures the player has met wander through it. Ten garden ideas practise area, rows, patterns, doubling and symmetry. Taking something back returns all its stars.
+- **Dance Studio.** Line up move cards to teach a pet a dance. Ten lessons introduce sequences, loops, counting steps and fixing mistakes. “My dance” is free play, and the saved dance becomes the pet's trick in the world.
+- **Show me why.** After a miss, the keeper acts out the answer one step at a time, at the child's own pace. It stops one step short so the child can finish it.
+- **Birthday party.** A grown-up can set a birthday under “My Learning”. On that day there is a cake, candles, a sharing puzzle, a present and balloons in every realm. The date stays on the device, and no year is stored.
 - **A living sky.** Day, sunset, starry night, rain and puddles pass as you explore. Seasons follow the Southern Hemisphere calendar, the moon shows its real phase, and Matariki appears in June and July. Tap the sky button for thirteen sky cards.
 - **Wonder spots.** Thirty glowing "?" bubbles hide short facts about nature, the sea and space, most with a kupu Māori (Māori word). They collect in a Wonder Journal.
 - **Creatures to meet.** Nine animated creatures of Aotearoa wander the realms, three in each. Walk up to one to earn its Kupu Card, with its Māori name, a guide to saying it and a fact. Words already met come back in matching puzzles.
@@ -35,6 +38,7 @@ The whole game is a single HTML file. No install, no accounts, no ads, no tracki
 | ![A wonder spot fact](screenshots/wonder-spot.png) | ![The Starlit Library](screenshots/library.png) |
 | ![A faded realm waiting to be restored](screenshots/faded.png) | ![Night in the restored meadow](screenshots/night.png) |
 | ![Steering light with mirrors](screenshots/mirrors.png) | ![My Garden](screenshots/garden.png) |
+| ![The Dance Studio](screenshots/dance.png) | ![Show me why](screenshots/show-me-why.png) |
 | ![Meeting a kiwi](screenshots/creature.png) | ![The welcome screen](screenshots/welcome.png) |
 
 ## What children practise
